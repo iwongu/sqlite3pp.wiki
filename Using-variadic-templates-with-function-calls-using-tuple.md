@@ -1,4 +1,4 @@
-After [this](/iwongu/sqlite3pp/wiki/using-variadic-templates-with-different-parameter-types.html), I started working on this code.
+After [this](/iwongu/sqlite3pp/wiki/Using-variadic-templates-with-different-parameter-types), I started working on this code.
 
     template <class R>
     void function0_impl(sqlite3_context* ctx, int nargs, sqlite3_value** values)
